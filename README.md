@@ -1,57 +1,53 @@
-<!--
-  PROJECT FERN // THE LOST WORLD
-  Pixel-art prehistoric field station.
-  Replace the placeholders in the Ranger's Log and Featured Fossils with your own details.
--->
+<!-- THE TESSERACT ARCHIVE // a personal library outside ordinary time -->
 
 <div align="center">
-  <img src="assets/fern-hero.svg" alt="Project Fern — The Lost World" width="100%" />
+  <img src="assets/tesseract-hero.svg" alt="The Tesseract — A Library Beyond Time" width="100%" />
   <br/>
 
-  <img src="https://img.shields.io/badge/SECTOR-RESTRICTED-243d30?style=for-the-badge&labelColor=071711" />
-  <img src="https://img.shields.io/badge/STATUS-EXPLORING-527e6a?style=for-the-badge&labelColor=071711" />
-  <img src="https://komarev.com/ghpvc/?username=y33tcore&style=for-the-badge&color=527e6a&label=VISITORS" />
+  <img src="https://img.shields.io/badge/ARCHIVE-OPEN-5a3828?style=for-the-badge&labelColor=100d0b" />
+  <img src="https://img.shields.io/badge/TIME_COORDINATE-UNKNOWN-a87949?style=for-the-badge&labelColor=100d0b" />
+  <img src="https://komarev.com/ghpvc/?username=y33tcore&style=for-the-badge&color=a87949&label=VISITORS" />
 </div>
 
 ---
 
-## ░ THE PARK ENTRANCE
+## ░ THE LIBRARY
 
-> *“Somewhere beyond the tree line, the old world is still alive.”*
+*Somewhere beyond the event horizon, time becomes a place.*
 
-Welcome to **Project Fern** — a little corner of GitHub where experiments roam, ideas evolve, and unfinished projects are allowed to grow teeth.
+Welcome to **The Tesseract** — my personal archive of experiments, ideas, code, and things I'm still trying to understand.
 
-I'm **y33tcore**. I like building things, exploring technology, and figuring out how systems work. This profile is my field journal.
+I'm **y33tcore**. I build, explore, take things apart, and follow interesting questions wherever they lead. Think of this profile as an endless library: every repository is a shelf, every commit is a moment preserved, and every new idea opens another corridor.
 
 ---
 
-## ░ ECOSYSTEM MONITOR
+## ░ THE GRAVITATIONAL RECORD
 
-The park's inhabitants represent the activity happening around this profile.
+The archive measures activity in its own strange units.
 
-| Species | Field indicator | What it tracks |
+| Archive phenomenon | GitHub signal | Meaning |
 |:--|:--|:--|
-| 🦖 **Tyrannosaurus** | Commit activity | Recent development |
-| 🦕 **Triceratops** | Repositories | Things being built |
-| 🪽 **Pterodactyl** | Stars & followers | Signals from the wider ecosystem |
-| 🛡️ **Stegosaurus** | Contribution streak | Consistency over time |
-| 🥚 **Hatchlings** | New experiments | Fresh ideas and side projects |
+| ✦ **Singularity** | Commit activity | Moments where ideas become code |
+| ⌗ **Bookshelves** | Repositories | Projects and experiments preserved |
+| ◉ **Distant observers** | Stars & followers | Connections beyond the archive |
+| ⏳ **Time dilation** | Contribution streak | Consistency across time |
+| ✧ **New timelines** | New projects | Possibilities just beginning |
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=y33tcore&show_icons=true&hide_border=true&bg_color=0b1b15&title_color=b6d5a8&text_color=d5dfce&icon_color=86ad86&ring_color=86ad86" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=y33tcore&layout=compact&hide_border=true&bg_color=0b1b15&title_color=b6d5a8&text_color=d5dfce" alt="Most used languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=y33tcore&show_icons=true&hide_border=true&bg_color=100d0b&title_color=e0b77f&text_color=e5d8c4&icon_color=c18b55&ring_color=c18b55" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=y33tcore&layout=compact&hide_border=true&bg_color=100d0b&title_color=e0b77f&text_color=e5d8c4" alt="Most used languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=y33tcore&hide_border=true&background=0B1B15&ring=86AD86&fire=D7B56D&currStreakLabel=B6D5A8&sideLabels=B6D5A8&dates=9BAF9D&currStreakNum=D5DFCE&sideNums=D5DFCE" alt="Contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=y33tcore&hide_border=true&background=100D0B&ring=C18B55&fire=E0B77F&currStreakLabel=E0B77F&sideLabels=E0B77F&dates=9B8975&currStreakNum=E5D8C4&sideNums=E5D8C4" alt="Contribution streak" />
 </div>
 
 ---
 
-## ░ THE RESEARCH STATION
+## ░ THE BOOKSHELVES
 
 <details open>
-<summary><b>🧪 Current equipment / technology interests</b></summary>
+<summary><b>⌘ The instruments on this expedition</b></summary>
 <br/>
 
 - **Languages:** Add your languages here
@@ -62,34 +58,34 @@ The park's inhabitants represent the activity happening around this profile.
 
 ---
 
-## ░ FOSSIL ARCHIVE
+## ░ THE INDEX OF WORLDS
 
-*Recovered projects from the forest floor.*
+*Each repository is a world that can be entered.*
 
-> Add your repositories here as you publish them. The cards below are intentionally left as slots rather than inventing projects.
+The archive is still being catalogued. As projects take shape, their records will appear here.
 
 <div align="center">
   <a href="https://github.com/y33tcore?tab=repositories">
-    <img src="https://img.shields.io/badge/OPEN_THE_ARCHIVE-Explore_repositories-243d30?style=for-the-badge&labelColor=071711" alt="Explore repositories" />
+    <img src="https://img.shields.io/badge/ENTER_THE_ARCHIVE-Browse_all_repositories-5a3828?style=for-the-badge&labelColor=100d0b" alt="Browse repositories" />
   </a>
 </div>
 
 ---
 
-## ░ RANGER'S LOG
+## ░ NOTES FROM THE CURATOR
 
-- **Callsign:** y33tcore
-- **Current mission:** Learning, building, experimenting.
-- **Long-term objective:** Turn curious ideas into useful things.
-- **Field status:** Always scouting the next trail.
+- **Curator:** y33tcore
+- **Present coordinate:** Somewhere between learning and building.
+- **Research interests:** AI, automation, software, and curious systems.
+- **Prime directive:** Turn questions into things that work.
 
-## ░ ESTABLISH CONTACT
+## ░ SIGNAL THROUGH THE BOOKSHELVES
 
 <div align="center">
-  <a href="https://github.com/y33tcore"><img src="https://img.shields.io/badge/GITHUB-y33tcore-243d30?style=for-the-badge&logo=github&logoColor=e1e9cf" alt="GitHub" /></a>
+  <a href="https://github.com/y33tcore"><img src="https://img.shields.io/badge/GITHUB-y33tcore-5a3828?style=for-the-badge&logo=github&logoColor=e5d8c4" alt="GitHub" /></a>
 </div>
 
 <br/>
 <div align="center">
-  <sub>PROJECT FERN · THE LOST WORLD · IF YOU CAN READ THIS, YOU'RE ALREADY INSIDE THE PARK.</sub>
+  <sub>THE TESSERACT ARCHIVE · BEYOND THE EVENT HORIZON · SOMEWHERE, SOMETIME, AN IDEA IS WAITING.</sub>
 </div>
