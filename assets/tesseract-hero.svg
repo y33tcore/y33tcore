@@ -1,65 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="title desc">
-<title id="title">The Tesseract Archive</title>
-<desc id="desc">A surreal library beyond time, with endless shelves, a luminous gravitational singularity, and golden threads connecting moments.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-labelledby="t d">
+<title id="t">Y33TCORE — The Tesseract Archive</title><desc id="d">A luxurious cinematic vision of an infinite library extending toward a glowing event horizon.</desc>
 <defs>
- <radialGradient id="space"><stop stop-color="#3b2921"/><stop offset=".48" stop-color="#171311"/><stop offset="1" stop-color="#08090d"/></radialGradient>
- <radialGradient id="glow"><stop stop-color="#f8dca0" stop-opacity=".8"/><stop offset=".35" stop-color="#d99b54" stop-opacity=".24"/><stop offset="1" stop-color="#d99b54" stop-opacity="0"/></radialGradient>
- <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#f4d8a0"/><stop offset=".5" stop-color="#b77a45"/><stop offset="1" stop-color="#493027"/></linearGradient>
- <linearGradient id="shelf" x2="0" y2="1"><stop stop-color="#785039"/><stop offset="1" stop-color="#211915"/></linearGradient>
- <pattern id="grain" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M0 6.5H7" stroke="#fff" stroke-opacity=".035"/></pattern>
- <filter id="blur"><feGaussianBlur stdDeviation="15"/></filter>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#080b12"/><stop offset=".56" stop-color="#15151a"/><stop offset="1" stop-color="#08090d"/></linearGradient>
+ <linearGradient id="horizon" x2="0" y2="1"><stop stop-color="#161722" stop-opacity="0"/><stop offset=".43" stop-color="#b77d4d" stop-opacity=".2"/><stop offset=".54" stop-color="#f3c98d" stop-opacity=".95"/><stop offset=".62" stop-color="#a36a42" stop-opacity=".24"/><stop offset="1" stop-color="#101018" stop-opacity="0"/></linearGradient>
+ <radialGradient id="core"><stop stop-color="#f4d4a1" stop-opacity=".9"/><stop offset=".22" stop-color="#c18a58" stop-opacity=".45"/><stop offset="1" stop-color="#c18a58" stop-opacity="0"/></radialGradient>
+ <linearGradient id="tower" x2="0" y2="1"><stop stop-color="#29272a"/><stop offset="1" stop-color="#080a0e"/></linearGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+ <filter id="glow"><feGaussianBlur stdDeviation="4"/></filter>
+ <pattern id="grain" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 4.5H5" stroke="#fff" stroke-opacity=".035"/></pattern>
 </defs>
-<rect width="1200" height="480" fill="url(#space)"/>
-<ellipse cx="760" cy="240" rx="380" ry="260" fill="url(#glow)" filter="url(#blur)"/>
-<!-- infinite library: stacked shelves receding toward the center -->
-<g fill="none" stroke="#a9784e" stroke-opacity=".5" stroke-width="3">
- <path d="M0 48H1200M0 104H1200M0 376H1200M0 432H1200"/>
- <path d="M0 48L530 202M1200 48L850 202M0 432L530 278M1200 432L850 278"/>
- <path d="M90 0L560 205M1110 0L820 205M90 480L560 275M1110 480L820 275"/>
+<rect width="1200" height="470" fill="url(#bg)"/>
+<!-- distant dimensional horizon -->
+<ellipse cx="600" cy="222" rx="580" ry="112" fill="url(#core)" filter="url(#soft)"/>
+<rect x="0" y="125" width="1200" height="190" fill="url(#horizon)"/>
+<path d="M0 221H1200" stroke="#f4d5a0" stroke-opacity=".75" stroke-width="1.5" filter="url(#glow)"/>
+<path d="M0 231H1200" stroke="#d49b63" stroke-opacity=".28"/>
+<!-- distant shelves, converging perspective -->
+<g fill="none" stroke="#96704e" stroke-opacity=".27" stroke-width="2">
+ <path d="M0 72L510 190M0 118L510 205M0 380L510 270M0 425L510 286"/>
+ <path d="M1200 72L690 190M1200 118L690 205M1200 380L690 270M1200 425L690 286"/>
+ <path d="M80 0L535 190M1120 0L665 190M80 470L535 278M1120 470L665 278"/>
 </g>
-<!-- book spines, left and right walls -->
+<!-- library towers: monumental shelves as a city of knowledge -->
 <g shape-rendering="crispEdges">
- <g>
-  <path fill="#6b4934" d="M38 65h25v77H38zM70 54h20v88H70zM98 67h31v75H98zM136 46h18v96h-18zM160 60h27v82h-27zM194 50h19v92h-19zM220 68h32v74h-32zM260 56h22v86h-22zM291 42h29v100h-29zM327 61h18v81h-18zM350 52h28v90h-28zM387 68h22v74h-22zM416 54h25v88h-25z"/>
-  <path fill="#b68a5a" d="M42 75h4v55h-4zM76 62h3v68h-3zM105 76h4v54h-4zM142 55h3v76h-3zM168 69h4v60h-4zM199 59h3v72h-3zM228 77h4v53h-4zM267 65h3v67h-3zM298 52h4v78h-4zM332 70h3v60h-3zM358 61h4v68h-4zM393 77h3v53h-3zM422 63h4v66h-4z"/>
+ <path fill="#090b10" d="M0 275h95v-64h22v-22h52v86h48v-52h28v-32h53v111h48v-74h35v-29h48v112h45v-55h30v-31h45v86h46v-60h28v-28h45v88h44v-67h35v-30h50v97h44v-82h35v-26h48v108h40v-62h28v-28h50v90h45v-77h34v-30h55v105h40v-61h34v-22h58v91h44v-60h45v-35h45v120H0z"/>
+ <path fill="url(#tower)" d="M38 282h118v-118h-20v-28H58v28H38zM177 298h108V179h-18v-25h-74v25h-16zM302 314h96V195h-18v-22h-61v22h-17zM416 322h82V207h-14v-21h-54v21h-14zM512 329h72V214h-12v-18h-48v18h-12zM616 329h72V214h-12v-18h-48v18h-12zM702 322h82V207h-14v-21h-54v21h-14zM802 314h96V195h-17v-22h-61v22h-18zM914 298h108V179h-16v-25h-74v25h-18zM1044 282h118V164h-20v-28h-78v28h-20z"/>
+ <g fill="#d7b27c" opacity=".65">
+  <path d="M72 178h5v3h-5zM111 198h4v3h-4zM84 225h4v3h-4zM130 247h5v3h-5zM215 193h5v3h-5zM252 226h4v3h-4zM203 258h5v3h-5zM338 210h4v3h-4zM374 245h5v3h-5zM350 278h4v3h-4zM445 221h4v3h-4zM475 255h4v3h-4zM535 230h4v3h-4zM562 267h4v3h-4zM642 230h4v3h-4zM670 267h4v3h-4zM724 221h4v3h-4zM756 255h4v3h-4zM829 210h4v3h-4zM865 245h5v3h-5zM842 278h4v3h-4zM944 193h5v3h-5zM981 226h4v3h-4zM963 258h5v3h-5zM1080 178h5v3h-5zM1120 220h4v3h-4zM1093 251h4v3h-4z"/>
  </g>
- <g>
-  <path fill="#513728" d="M1160 65h-25v77h25zM1128 54h-20v88h20zM1100 67h-31v75h31zM1062 46h-18v96h18zM1038 60h-27v82h27zM1004 50h-19v92h19zM978 68h-32v74h32zM938 56h-22v86h22zM907 42h-29v100h29zM871 61h-18v81h18zM848 52h-28v90h28zM811 68h-22v74h22zM782 54h-25v88h25z"/>
-  <path fill="#b68a5a" d="M1154 75h-4v55h4zM1124 62h-3v68h3zM1095 76h-4v54h4zM1058 55h-3v76h3zM1032 69h-4v60h4zM1001 59h-3v72h3zM972 77h-4v53h4zM933 65h-3v67h3zM902 52h-4v78h4zM868 70h-3v60h3zM842 61h-4v68h4zM807 77h-3v53h3zM778 63h-4v66h4z"/>
- </g>
- <!-- lower shelves -->
- <path fill="#30221b" d="M0 365h490v12H0zM710 365h490v12H710zM0 421h490v11H0zM710 421h490v11H710z"/>
- <path fill="#8b6240" d="M30 320h18v44H30zM54 308h25v56H54zM85 325h18v39H85zM110 300h28v64h-28zM145 316h22v48h-22zM175 305h17v59h-17zM200 324h28v40h-28zM235 310h20v54h-20zM265 326h25v38h-25zM300 303h19v61h-19zM330 319h28v45h-28zM366 307h18v57h-18zM390 325h28v39h-28z"/>
- <path fill="#9b7049" d="M790 320h18v44h-18zM814 308h25v56h-25zM845 325h18v39h-18zM870 300h28v64h-28zM905 316h22v48h-22zM935 305h17v59h-17zM960 324h28v40h-28zM995 310h20v54h-20zM1025 326h25v38h-25zM1060 303h19v61h-19zM1090 319h28v45h-28zM1126 307h18v57h-18zM1150 325h28v39h-28z"/>
 </g>
-<!-- central event horizon -->
-<circle cx="650" cy="238" r="168" fill="url(#glow)"/>
-<ellipse cx="650" cy="238" rx="172" ry="58" fill="none" stroke="#d9a15f" stroke-width="5" opacity=".7" transform="rotate(-17 650 238)"/>
-<ellipse cx="650" cy="238" rx="145" ry="42" fill="none" stroke="#f3d6a0" stroke-width="2" opacity=".8" transform="rotate(14 650 238)"/>
-<circle cx="650" cy="238" r="91" fill="#030407"/>
-<circle cx="650" cy="238" r="99" fill="none" stroke="#d9a15f" stroke-width="2" opacity=".8"/>
-<path d="M482 233Q650 175 818 233M500 257Q650 304 800 257" fill="none" stroke="#f2d5a0" stroke-opacity=".55" stroke-width="2"/>
-<!-- time threads / bookshelf lines into singularity -->
-<g fill="none" stroke="#e7bd7c" stroke-opacity=".48">
- <path d="M0 160Q330 150 558 222M0 285Q330 315 558 253M1200 160Q960 150 742 222M1200 285Q960 315 742 253"/>
- <path d="M260 0Q420 110 585 190M940 0Q780 110 715 190M260 480Q420 365 585 286M940 480Q780 365 715 286"/>
+<!-- central library axis / luminous tesseract -->
+<ellipse cx="600" cy="223" rx="165" ry="24" fill="none" stroke="#e4b77e" stroke-opacity=".6" stroke-width="2"/>
+<ellipse cx="600" cy="223" rx="108" ry="14" fill="none" stroke="#f4d6a4" stroke-opacity=".45"/>
+<circle cx="600" cy="222" r="56" fill="#07090d"/>
+<circle cx="600" cy="222" r="68" fill="none" stroke="#d8a36d" stroke-opacity=".65" stroke-width="2"/>
+<circle cx="600" cy="222" r="88" fill="url(#core)" opacity=".45"/>
+<path d="M512 222H688M600 134V310" stroke="#e7c18e" stroke-opacity=".22"/>
+<!-- fine star points -->
+<g fill="#f1d9b1">
+ <circle cx="246" cy="94" r="1.2"/><circle cx="355" cy="146" r="1.1"/><circle cx="432" cy="79" r="1.2"/><circle cx="781" cy="91" r="1.1"/><circle cx="913" cy="143" r="1.3"/><circle cx="1032" cy="89" r="1.1"/>
+ <circle cx="190" cy="326" r="1"/><circle cx="1004" cy="344" r="1.1"/><circle cx="744" cy="372" r="1"/>
 </g>
-<!-- drifting dust motes -->
-<g fill="#f3d7a0">
- <circle cx="462" cy="113" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="5s" repeatCount="indefinite"/></circle>
- <circle cx="825" cy="132" r="2"><animate attributeName="opacity" values="1;.2;1" dur="7s" repeatCount="indefinite"/></circle>
- <circle cx="522" cy="348" r="2"><animate attributeName="opacity" values=".2;.9;.2" dur="6s" repeatCount="indefinite"/></circle>
- <circle cx="790" cy="340" r="1.8"><animate attributeName="opacity" values=".9;.2;.9" dur="8s" repeatCount="indefinite"/></circle>
- <circle cx="355" cy="220" r="1.5"/><circle cx="910" cy="260" r="1.5"/><circle cx="600" cy="75" r="1.5"/>
+<!-- micro HUD -->
+<g font-family="monospace" fill="#c8a77e" opacity=".8" font-size="9" letter-spacing="2">
+ <text x="38" y="30">TESSERACT ARCHIVE / PERSONAL INDEX</text><text x="1025" y="30">COORD. 05:12:∞</text>
+ <text x="38" y="450">FIG. 001 — THE LIBRARY AT THE EDGE OF TIME</text><text x="1002" y="450">Y33TCORE / EST. NOWHERE</text>
 </g>
-<rect width="1200" height="480" fill="url(#grain)"/>
-<rect x="28" y="26" width="1144" height="428" fill="none" stroke="#c49a69" stroke-opacity=".42" stroke-width="2"/>
-<g font-family="monospace" fill="#f0dfc2">
- <text x="62" y="74" font-size="15" letter-spacing="5" fill="#c49a69">ARCHIVE ACCESS  /  TIME IS NOT LINEAR</text>
- <text x="62" y="137" font-size="51" font-weight="bold" letter-spacing="2">THE TESSERACT</text>
- <text x="66" y="172" font-size="20" letter-spacing="8" fill="#d9b989">A LIBRARY BEYOND TIME</text>
- <path d="M66 194h360" stroke="#c49a69" stroke-width="2"/>
- <text x="66" y="225" font-size="14" letter-spacing="2" fill="#d8c5a5">EVERY BOOK A POSSIBILITY. EVERY LINE A CONNECTION.</text>
- <text x="66" y="420" font-size="12" letter-spacing="3" fill="#b18c64">PERSONAL KNOWLEDGE ARCHIVE  ·  CURATOR: Y33TCORE</text>
+<g font-family="Georgia, 'Times New Roman', serif" text-anchor="middle">
+ <text x="600" y="91" fill="#f3eadc" font-size="43" letter-spacing="11">Y33TCORE</text>
+ <text x="600" y="116" fill="#d5b88f" font-size="11" letter-spacing="6">THE TESSERACT ARCHIVE</text>
 </g>
+<rect width="1200" height="470" fill="url(#grain)"/>
+<rect x="18" y="18" width="1164" height="434" fill="none" stroke="#c29a6e" stroke-opacity=".26"/>
 </svg>
