@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+<title id="title">Project Fern — The Lost World</title><desc id="desc">A pixel-art prehistoric research outpost in a foggy jungle, with a distant dinosaur silhouette.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#071712"/><stop offset=".58" stop-color="#102c23"/><stop offset="1" stop-color="#1b3b2d"/></linearGradient>
+ <linearGradient id="mist" x2="1"><stop stop-color="#c1d6b7" stop-opacity="0"/><stop offset=".5" stop-color="#c1d6b7" stop-opacity=".24"/><stop offset="1" stop-color="#c1d6b7" stop-opacity="0"/></linearGradient>
+ <pattern id="pixels" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 7.5H8" stroke="#d7e8c5" stroke-opacity=".025"/></pattern>
+</defs>
+<rect width="1200" height="440" fill="url(#sky)"/>
+<!-- distant canopy -->
+<path fill="#0b211a" d="M0 170h40v-35h32v-28h40v40h32v-55h40v-25h48v45h32v-30h48v40h38v-65h50v-30h45v60h40v-35h48v45h36v-62h52v-24h42v66h42v-38h45v42h42v-60h48v-25h45v72h38v-42h44v42h38v-55h48v50h40v-25h48v65h32v-30h42v80z"/>
+<path fill="#123326" d="M0 226h30v-55h40v25h30v-66h38v45h35v-34h38v-51h40v76h36v-40h40v60h34v-82h44v45h36v-60h45v65h36v-30h40v55h40v-72h42v35h42v-54h45v70h35v-44h42v62h40v-88h44v60h40v-38h42v68h38v-50h42v55h40v-65h42v88z"/>
+<!-- mountains / waterfall -->
+<path fill="#183c30" d="M0 285 165 174l90 68 133-132 114 121 130-104 155 150 100-93 180 120 133-100v236H0z"/>
+<path fill="#527e6a" opacity=".55" d="M466 175h18v119h-18zM484 200h10v108h-10zM496 224h9v88h-9z"/>
+<path fill="#9ab99b" opacity=".35" d="M470 175h5v115h-5zM490 205h3v95h-3z"/>
+<!-- foreground jungle -->
+<path fill="#071711" d="M0 318h40v-38h22v-45h25v53h26v-68h28v48h26v-30h30v58h32v-45h27v-50h30v62h30v-37h32v92h34v-50h26v-42h30v68h40v-45h32v68h40v-58h26v-42h26v75h40v-45h32v67h34v-38h28v-65h26v57h36v-39h32v82h32v-50h28v-38h27v60h36v-40h28v70h36v-55h26v-32h30v66h36v-48h30v68h35v-35h27v-50h30v86h40v122H0z"/>
+<!-- research station -->
+<g shape-rendering="crispEdges">
+ <path fill="#382f25" d="M735 257h220v135H735z"/><path fill="#65523b" d="M715 250h260v20H715z"/><path fill="#8a7049" d="M750 226h190v26H750z"/><path fill="#283d31" d="M765 280h160v80H765z"/>
+ <path fill="#b6a16c" d="M785 290h34v38h-34zM865 290h34v38h-34z"/><path fill="#17271f" d="M792 297h20v25h-20zM872 297h20v25h-20z"/>
+ <path fill="#9b7547" d="M820 340h48v52h-48z"/><path fill="#d2b77b" d="M838 357h6v6h-6z"/>
+ <path fill="#243d30" d="M710 385h270v14H710z"/><path fill="#b3a06b" d="M735 246h220v6H735z"/>
+ <path fill="#8ba58a" d="M750 214h18v12h-18zM925 214h18v12h-18z"/>
+</g>
+<!-- dinosaur silhouette -->
+<g fill="#07130f" shape-rendering="crispEdges">
+ <path d="M180 300h28v-24h22v-18h18v-26h18v-18h34v10h20v18h-12v20h-22v16h-10v28h-18v18h-20v-18h-12v-18h-20v24h-20v-12h-18z"/>
+ <path d="M282 225h16v-10h-16z"/><path d="M297 215h5v5h-5z" fill="#d4c77c"/>
+ <path d="M198 322h16v33h-16zM254 320h16v35h-16zM178 300h-35v-8h35z"/>
+</g>
+<!-- glowing fungi -->
+<g shape-rendering="crispEdges"><path fill="#8ac69b" d="M100 354h6v22h-6zM90 350h26v8H90zM1080 330h6v26h-6zM1068 326h28v8h-28z"/><path fill="#d1d99a" d="M95 346h16v5H95zM1074 322h16v5h-16z"/></g>
+<!-- fog bands -->
+<g fill="url(#mist)"><rect x="-200" y="185" width="1600" height="30"><animate attributeName="x" values="-200;-80;-200" dur="34s" repeatCount="indefinite"/></rect><rect x="-300" y="300" width="1600" height="22"><animate attributeName="x" values="-300;-80;-300" dur="42s" repeatCount="indefinite"/></rect></g>
+<rect width="1200" height="440" fill="url(#pixels)"/>
+<rect x="34" y="28" width="1132" height="384" fill="none" stroke="#9ab99b" stroke-opacity=".34" stroke-width="2"/>
+<g font-family="monospace" fill="#e1e9cf"><text x="66" y="84" font-size="17" letter-spacing="5" fill="#a5c6a4">FIELD NOTE 001  /  RESTRICTED ZONE</text><text x="64" y="148" font-size="56" font-weight="bold" letter-spacing="2">PROJECT FERN</text><text x="68" y="181" font-size="19" letter-spacing="7" fill="#c0d0b6">THE LOST WORLD</text><path d="M68 202h350" stroke="#9ab99b" stroke-width="2"/><text x="68" y="232" font-size="14" letter-spacing="2" fill="#c3d1bd">A DIGITAL HABITAT, OVERGROWN BY CURIOSITY.</text><text x="68" y="388" font-size="12" letter-spacing="3" fill="#91aa91">EST. UNKNOWN  ·  EXPEDITION LOG: Y33TCORE</text></g>
+</svg>
