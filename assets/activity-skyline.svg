@@ -2160,20 +2160,20 @@
 <rect x="393" y="387.0" width="2.5" height="2" fill="#e7bd80" opacity="0.48"/>
 </g>
 <g>
-<path d="M415 374.0 l7 -5 h28 l-7 5 z" fill="#51443c" opacity=".9"/>
-<path d="M443 374.0 l7 -5 v12.0 l-7 5 z" fill="url(#side)"/>
-<rect x="415" y="374.0" width="28" height="12.0" fill="#242225" stroke="#6d5745" stroke-opacity=".24" stroke-width=".7"/>
-<rect x="437" y="381.0" width="2.5" height="2" fill="#e7bd80" opacity="0.48"/>
+<path d="M415 310.0 l7 -5 h28 l-7 5 z" fill="#51443c" opacity=".9"/>
+<path d="M443 310.0 l7 -5 v76.0 l-7 5 z" fill="url(#side)"/>
+<rect x="415" y="310.0" width="28" height="76.0" fill="#322e32" stroke="#6d5745" stroke-opacity=".24" stroke-width=".7"/>
+<rect x="437" y="332.0" width="2.5" height="2" fill="#e7bd80" opacity="0.89"/>
+<rect x="424" y="343.0" width="2.5" height="2" fill="#e7bd80" opacity="0.89"/>
+<rect x="431" y="354.0" width="2.5" height="2" fill="#e7bd80" opacity="0.89"/>
+<rect x="438" y="365.0" width="2.5" height="2" fill="#e7bd80" opacity="0.89"/>
+<rect x="425" y="376.0" width="2.5" height="2" fill="#e7bd80" opacity="0.89"/>
 </g>
 <g>
-<path d="M458 310.0 l7 -5 h28 l-7 5 z" fill="#51443c" opacity=".9"/>
-<path d="M486 310.0 l7 -5 v76.0 l-7 5 z" fill="url(#side)"/>
-<rect x="458" y="310.0" width="28" height="76.0" fill="#322e32" stroke="#6d5745" stroke-opacity=".24" stroke-width=".7"/>
-<rect x="481" y="335.0" width="2.5" height="2" fill="#e7bd80" opacity="0.89"/>
-<rect x="468" y="346.0" width="2.5" height="2" fill="#e7bd80" opacity="0.89"/>
-<rect x="475" y="357.0" width="2.5" height="2" fill="#e7bd80" opacity="0.89"/>
-<rect x="482" y="368.0" width="2.5" height="2" fill="#e7bd80" opacity="0.89"/>
-<rect x="469" y="379.0" width="2.5" height="2" fill="#e7bd80" opacity="0.89"/>
+<path d="M458 374.0 l7 -5 h28 l-7 5 z" fill="#51443c" opacity=".9"/>
+<path d="M486 374.0 l7 -5 v12.0 l-7 5 z" fill="url(#side)"/>
+<rect x="458" y="374.0" width="28" height="12.0" fill="#242225" stroke="#6d5745" stroke-opacity=".24" stroke-width=".7"/>
+<rect x="481" y="384.0" width="2.5" height="2" fill="#e7bd80" opacity="0.48"/>
 </g>
 <g>
 <path d="M501 374.0 l7 -5 h28 l-7 5 z" fill="#51443c" opacity=".9"/>
