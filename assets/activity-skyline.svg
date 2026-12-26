@@ -2136,20 +2136,20 @@
 <rect x="217" y="384.0" width="2.5" height="2" fill="#e7bd80" opacity="0.48"/>
 </g>
 <g>
-<path d="M243 374.0 l7 -5 h28 l-7 5 z" fill="#51443c" opacity=".9"/>
-<path d="M271 374.0 l7 -5 v12.0 l-7 5 z" fill="url(#side)"/>
-<rect x="243" y="374.0" width="28" height="12.0" fill="#242225" stroke="#6d5745" stroke-opacity=".24" stroke-width=".7"/>
-<rect x="261" y="387.0" width="2.5" height="2" fill="#e7bd80" opacity="0.48"/>
+<path d="M243 310.0 l7 -5 h28 l-7 5 z" fill="#51443c" opacity=".9"/>
+<path d="M271 310.0 l7 -5 v76.0 l-7 5 z" fill="url(#side)"/>
+<rect x="243" y="310.0" width="28" height="76.0" fill="#322e32" stroke="#6d5745" stroke-opacity=".24" stroke-width=".7"/>
+<rect x="261" y="320.0" width="2.5" height="2" fill="#e7bd80" opacity="0.89"/>
+<rect x="248" y="331.0" width="2.5" height="2" fill="#e7bd80" opacity="0.89"/>
+<rect x="255" y="342.0" width="2.5" height="2" fill="#e7bd80" opacity="0.89"/>
+<rect x="262" y="353.0" width="2.5" height="2" fill="#e7bd80" opacity="0.89"/>
+<rect x="249" y="364.0" width="2.5" height="2" fill="#e7bd80" opacity="0.89"/>
 </g>
 <g>
-<path d="M286 310.0 l7 -5 h28 l-7 5 z" fill="#51443c" opacity=".9"/>
-<path d="M314 310.0 l7 -5 v76.0 l-7 5 z" fill="url(#side)"/>
-<rect x="286" y="310.0" width="28" height="76.0" fill="#322e32" stroke="#6d5745" stroke-opacity=".24" stroke-width=".7"/>
-<rect x="305" y="323.0" width="2.5" height="2" fill="#e7bd80" opacity="0.89"/>
-<rect x="292" y="334.0" width="2.5" height="2" fill="#e7bd80" opacity="0.89"/>
-<rect x="299" y="345.0" width="2.5" height="2" fill="#e7bd80" opacity="0.89"/>
-<rect x="306" y="356.0" width="2.5" height="2" fill="#e7bd80" opacity="0.89"/>
-<rect x="293" y="367.0" width="2.5" height="2" fill="#e7bd80" opacity="0.89"/>
+<path d="M286 374.0 l7 -5 h28 l-7 5 z" fill="#51443c" opacity=".9"/>
+<path d="M314 374.0 l7 -5 v12.0 l-7 5 z" fill="url(#side)"/>
+<rect x="286" y="374.0" width="28" height="12.0" fill="#242225" stroke="#6d5745" stroke-opacity=".24" stroke-width=".7"/>
+<rect x="305" y="381.0" width="2.5" height="2" fill="#e7bd80" opacity="0.48"/>
 </g>
 <g>
 <path d="M329 374.0 l7 -5 h28 l-7 5 z" fill="#51443c" opacity=".9"/>
@@ -2194,25 +2194,25 @@
 <rect x="593" y="384.0" width="2.5" height="2" fill="#e7bd80" opacity="0.48"/>
 </g>
 <g>
-<path d="M630 374.0 l7 -5 h28 l-7 5 z" fill="#51443c" opacity=".9"/>
-<path d="M658 374.0 l7 -5 v12.0 l-7 5 z" fill="url(#side)"/>
-<rect x="630" y="374.0" width="28" height="12.0" fill="#242225" stroke="#6d5745" stroke-opacity=".24" stroke-width=".7"/>
-<rect x="637" y="387.0" width="2.5" height="2" fill="#e7bd80" opacity="0.48"/>
+<path d="M630 365.4666666666667 l7 -5 h28 l-7 5 z" fill="#51443c" opacity=".9"/>
+<path d="M658 365.4666666666667 l7 -5 v20.53333333333333 l-7 5 z" fill="url(#side)"/>
+<rect x="630" y="365.4666666666667" width="28" height="20.53333333333333" fill="#262427" stroke="#6d5745" stroke-opacity=".24" stroke-width=".7"/>
+<rect x="637" y="378.4666666666667" width="2.5" height="2" fill="#e7bd80" opacity="0.54"/>
+<rect x="644" y="379.4666666666667" width="2.5" height="2" fill="#e7bd80" opacity="0.54"/>
 </g>
 <g>
-<path d="M673 365.4666666666667 l7 -5 h28 l-7 5 z" fill="#51443c" opacity=".9"/>
-<path d="M701 365.4666666666667 l7 -5 v20.53333333333333 l-7 5 z" fill="url(#side)"/>
-<rect x="673" y="365.4666666666667" width="28" height="20.53333333333333" fill="#262427" stroke="#6d5745" stroke-opacity=".24" stroke-width=".7"/>
-<rect x="681" y="381.4666666666667" width="2.5" height="2" fill="#e7bd80" opacity="0.54"/>
-<rect x="688" y="372.4666666666667" width="2.5" height="2" fill="#e7bd80" opacity="0.54"/>
+<path d="M673 361.2 l7 -5 h28 l-7 5 z" fill="#51443c" opacity=".9"/>
+<path d="M701 361.2 l7 -5 v24.8 l-7 5 z" fill="url(#side)"/>
+<rect x="673" y="361.2" width="28" height="24.8" fill="#272528" stroke="#6d5745" stroke-opacity=".24" stroke-width=".7"/>
+<rect x="681" y="379.2" width="2.5" height="2" fill="#e7bd80" opacity="0.56"/>
+<rect x="688" y="376.2" width="2.5" height="2" fill="#e7bd80" opacity="0.56"/>
+<rect x="695" y="373.2" width="2.5" height="2" fill="#e7bd80" opacity="0.56"/>
 </g>
 <g>
-<path d="M716 361.2 l7 -5 h28 l-7 5 z" fill="#51443c" opacity=".9"/>
-<path d="M744 361.2 l7 -5 v24.8 l-7 5 z" fill="url(#side)"/>
-<rect x="716" y="361.2" width="28" height="24.8" fill="#272528" stroke="#6d5745" stroke-opacity=".24" stroke-width=".7"/>
-<rect x="725" y="368.2" width="2.5" height="2" fill="#e7bd80" opacity="0.56"/>
-<rect x="732" y="379.2" width="2.5" height="2" fill="#e7bd80" opacity="0.56"/>
-<rect x="739" y="376.2" width="2.5" height="2" fill="#e7bd80" opacity="0.56"/>
+<path d="M716 374.0 l7 -5 h28 l-7 5 z" fill="#51443c" opacity=".9"/>
+<path d="M744 374.0 l7 -5 v12.0 l-7 5 z" fill="url(#side)"/>
+<rect x="716" y="374.0" width="28" height="12.0" fill="#242225" stroke="#6d5745" stroke-opacity=".24" stroke-width=".7"/>
+<rect x="725" y="384.0" width="2.5" height="2" fill="#e7bd80" opacity="0.48"/>
 </g>
 
 <g font-family="monospace" fill="#d4b58c">
